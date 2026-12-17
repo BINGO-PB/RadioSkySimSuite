@@ -150,10 +150,10 @@ dev = [
 
 
 [project.urls]
-Homepage = "https://github.com/barosil/RadioSkySim"
-"Bug Tracker" = "https://github.com/barosil/RadioSkySim/issues"
-Discussions = "https://github.com/barosil/RadioSkySim/discussions"
-Changelog = "https://github.com/barosil/RadioSkySim/releases"
+Homepage = "https://github.com/BINGO-PB/RadioSkySimSuite"
+"Bug Tracker" = "https://github.com/BINGO-PB/RadioSkySimSuite/issues"
+Discussions = "https://github.com/BINGO-PB/RadioSkySimSuite/discussions"
+Changelog = "https://github.com/BINGO-PB/RadioSkySimSuite/releases"
 
 [project.scripts]
 radioskysims = "radioskysims.bootstrap.cli:main"
