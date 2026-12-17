@@ -18,7 +18,7 @@
 	url = git@github.com:BINGO-PB/radioskysims-radiotelescope.git
 [submodule "packages/gnsstools4astro"]
 	path = packages/gnsstools4astro
-	url = git@github.com:BINGO-PB/gnsstools4astro.git
+	url = git@github.com:BINGO-PB/GNSStools4Astro.git
 [submodule "packages/radioskysims-simulation"]
 	path = packages/radioskysims-simulation
 	url = git@github.com:BINGO-PB/radioskysims-simulation.git
