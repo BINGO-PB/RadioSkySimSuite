@@ -1,5 +1,9 @@
 # RadioSkySim
 
+[![CI](https://github.com/BINGO-PB/RadioSkySimSuite/actions/workflows/ci.yml/badge.svg)](https://github.com/BINGO-PB/RadioSkySimSuite/actions/workflows/ci.yml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+[![Python 3.11+](https://img.shields.io/badge/python-3.11+-blue.svg)](https://www.python.org/)
+
 Simulação e análise do céu de rádio visto por um radiotelescópio *single dish*
 em modo de trânsito. Desenvolvido pela **colaboração BINGO**.
 

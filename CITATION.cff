@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: >-
+  If you use this software, please cite it using the metadata from this file
+  and reference the BINGO Collaboration.
+type: software
+title: "RadioSkySimSuite — simulation and analysis of the radio sky for single-dish telescopes"
+authors:
+  - name: "BINGO Collaboration"
+  - name: "BINGO-PB Team"
+    website: "https://bingotelescope.org"
+repository-code: "https://github.com/BINGO-PB/RadioSkySimSuite"
+url: "https://bingotelescope.org"
+abstract: >-
+  Simulation and analysis suite for single-dish radio astronomy: beams, pointing, satellites, sky maps, TOD synthesis and scientific visualization.
+keywords:
+  - radio astronomy
+  - cosmology
+  - BINGO telescope
+  - 21cm intensity mapping
+license: MIT
+version: "0.1.0"
+date-released: 2026-12-17
